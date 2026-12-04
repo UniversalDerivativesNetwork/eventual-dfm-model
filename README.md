@@ -1,5 +1,3 @@
-# Selfin tail engine
-
 DFM + jump-diffusion + EVT for a book of event contracts.
 
     pip install numpy pandas scipy statsmodels
